@@ -1,0 +1,24 @@
+
+<div class="container p-0 d-flex flex-column justify-content-center align-item-center">
+
+<h1 class="my-3">Stupid Coaching</h1>
+
+  <div class="shadow-sm p-3 mb-5 bg-white rounded">
+    <p>
+      <%= @answer %>
+    </p>
+    <p>
+      <em>- You</em>
+    </p>
+  </div>
+
+  <div class="shadow-sm p-3 mb-5 bg-white rounded">
+    <p>
+      <strong><%= @coach_answer %></strong>
+    </p>
+    <p>
+      - <em>Your Coach</em>
+    </p>
+  </div>
+<%= link_to "Go back to form", ask_path, class: "link" %>
+</div>
